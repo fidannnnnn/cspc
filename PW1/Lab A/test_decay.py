@@ -36,4 +36,4 @@ def test_matches_law():
     average = np.mean(results)
     expected = N0 * np.exp(-lam * t)
 
-    assert average == pytest.approx(expected, rel=0.05)
+    assert average == pytest.approx(expected, rel=0.05)x

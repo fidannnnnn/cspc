@@ -16,4 +16,3 @@ speedup = loop_time / numpy_time
 
 print(f"Loop time: {loop_time:.4f} s")
 print(f"NumPy time: {numpy_time:.4f} s")
-print(f"Speed-up: {speedup:.2f}x faster")
