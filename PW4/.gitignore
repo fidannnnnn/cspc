@@ -1,0 +1,5 @@
+.snakemake/
+__pycache__/
+README.bak
+README_old.md
+README_before_final.md
